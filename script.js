@@ -177,6 +177,22 @@
     updateActiveLink();
   }
 
+  /* ---------- Точный переход по якорю после загрузки ---------- */
+
+  function scrollToHash() {
+    if (!window.location.hash || window.location.hash.length < 2) return;
+
+    var id = decodeURIComponent(window.location.hash.slice(1));
+    var target = document.getElementById(id);
+    if (!target) return;
+
+    requestAnimationFrame(function () {
+      target.scrollIntoView();
+    });
+  }
+
+  window.addEventListener("load", scrollToHash);
+
   /* ---------- Current year ---------- */
 
   var yearNode = document.querySelector("[data-year]");
