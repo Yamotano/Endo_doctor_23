@@ -795,6 +795,28 @@ svg { display: block; }
   color: var(--muted);
 }
 
+.direction-card--wide {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+  padding: 28px 32px;
+  background: linear-gradient(135deg, var(--rose-soft) 0%, var(--white) 55%);
+}
+
+.direction-card--wide .direction-icon {
+  flex: none;
+  margin-bottom: 0;
+}
+
+.direction-wide-copy {
+  max-width: 780px;
+}
+
+.direction-card--wide h3 {
+  margin-bottom: 8px;
+}
+
 /* ---------- Symptoms ---------- */
 
 .symptoms-wrap { padding-top: 0; }
@@ -1652,6 +1674,8 @@ svg { display: block; }
 
   .directions-grid { grid-template-columns: 1fr; }
   .direction-card { padding: 26px 22px; }
+  .direction-card--wide { flex-direction: column; align-items: flex-start; gap: 0; }
+  .direction-card--wide .direction-icon { margin-bottom: 22px; }
 
   .symptoms { border-radius: 26px; padding: 28px 22px; }
   .symptoms-list li { font-size: 13.5px; }
